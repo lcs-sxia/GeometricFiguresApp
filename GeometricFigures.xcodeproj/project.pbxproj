@@ -6,17 +6,20 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		35D1B1A32F3A432400BB866C /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 35D1B19F2F3A432400BB866C /* Assets.xcassets */; };
+		35D1B1A52F3A432400BB866C /* GeometricFiguresApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35D1B1A12F3A432400BB866C /* GeometricFiguresApp.swift */; };
+		35D1B1A82F3A444F00BB866C /* CircleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35D1B1A72F3A444F00BB866C /* CircleView.swift */; };
+		35D1B1AC2F3A457200BB866C /* Circle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35D1B1AB2F3A457200BB866C /* Circle.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		35D1B1912F3A415800BB866C /* GeometricFigures.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GeometricFigures.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		35D1B19F2F3A432400BB866C /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		35D1B1A12F3A432400BB866C /* GeometricFiguresApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeometricFiguresApp.swift; sourceTree = "<group>"; };
+		35D1B1A72F3A444F00BB866C /* CircleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CircleView.swift; sourceTree = "<group>"; };
+		35D1B1AB2F3A457200BB866C /* Circle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Circle.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		35D1B1932F3A415800BB866C /* GeometricFigures */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = GeometricFigures;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		35D1B18E2F3A415800BB866C /* Frameworks */ = {
@@ -32,7 +35,7 @@
 		35D1B1882F3A415800BB866C = {
 			isa = PBXGroup;
 			children = (
-				35D1B1932F3A415800BB866C /* GeometricFigures */,
+				35D1B1A22F3A432400BB866C /* GeometricFigures */,
 				35D1B1922F3A415800BB866C /* Products */,
 			);
 			sourceTree = "<group>";
@@ -43,6 +46,33 @@
 				35D1B1912F3A415800BB866C /* GeometricFigures.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		35D1B1A22F3A432400BB866C /* GeometricFigures */ = {
+			isa = PBXGroup;
+			children = (
+				35D1B1A12F3A432400BB866C /* GeometricFiguresApp.swift */,
+				35D1B1A92F3A450000BB866C /* Model */,
+				35D1B1A62F3A43F100BB866C /* Views */,
+				35D1B19F2F3A432400BB866C /* Assets.xcassets */,
+			);
+			path = GeometricFigures;
+			sourceTree = "<group>";
+		};
+		35D1B1A62F3A43F100BB866C /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				35D1B1A72F3A444F00BB866C /* CircleView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		35D1B1A92F3A450000BB866C /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				35D1B1AB2F3A457200BB866C /* Circle.swift */,
+			);
+			path = Model;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -59,9 +89,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				35D1B1932F3A415800BB866C /* GeometricFigures */,
 			);
 			name = GeometricFigures;
 			packageProductDependencies = (
@@ -109,6 +136,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				35D1B1A32F3A432400BB866C /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -119,6 +147,9 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				35D1B1A82F3A444F00BB866C /* CircleView.swift in Sources */,
+				35D1B1A52F3A432400BB866C /* GeometricFiguresApp.swift in Sources */,
+				35D1B1AC2F3A457200BB866C /* Circle.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
