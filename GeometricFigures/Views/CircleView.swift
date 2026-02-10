@@ -12,7 +12,9 @@ struct CircleView: View {
     var body: some View {
         VStack {
             // TODO: Add image later
-         
+            Image("CircleDiagram")
+                .resizable()
+                .scaledToFit()
             // Label for the slider
             Text("Radius")
             // Slider for radius input
@@ -23,7 +25,12 @@ struct CircleView: View {
             )
             // Label showing the current slider value
             Text("Radius is \(currentCircle.radius.formatted())")
+            Text("Diameter is \(currentCircle.diameter.formatted())")
+            Text("Area is \(currentCircle.area.formatted())")
+            Text("Circumference is \(currentCircle.circumference.formatted())")
+            Spacer()
         }
+        .padding()
     }
 }
 

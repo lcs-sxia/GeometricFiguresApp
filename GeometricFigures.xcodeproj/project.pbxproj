@@ -11,6 +11,8 @@
 		35D1B1A52F3A432400BB866C /* GeometricFiguresApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35D1B1A12F3A432400BB866C /* GeometricFiguresApp.swift */; };
 		35D1B1A82F3A444F00BB866C /* CircleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35D1B1A72F3A444F00BB866C /* CircleView.swift */; };
 		35D1B1AC2F3A457200BB866C /* Circle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35D1B1AB2F3A457200BB866C /* Circle.swift */; };
+		35D1B1B02F3A507A00BB866C /* SquareBasedPyramid.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35D1B1AF2F3A507A00BB866C /* SquareBasedPyramid.swift */; };
+		35D1B1B22F3A511500BB866C /* SquareBasedPyramidView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35D1B1B12F3A511500BB866C /* SquareBasedPyramidView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -19,6 +21,8 @@
 		35D1B1A12F3A432400BB866C /* GeometricFiguresApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeometricFiguresApp.swift; sourceTree = "<group>"; };
 		35D1B1A72F3A444F00BB866C /* CircleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CircleView.swift; sourceTree = "<group>"; };
 		35D1B1AB2F3A457200BB866C /* Circle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Circle.swift; sourceTree = "<group>"; };
+		35D1B1AF2F3A507A00BB866C /* SquareBasedPyramid.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SquareBasedPyramid.swift; sourceTree = "<group>"; };
+		35D1B1B12F3A511500BB866C /* SquareBasedPyramidView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SquareBasedPyramidView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -63,6 +67,7 @@
 			isa = PBXGroup;
 			children = (
 				35D1B1A72F3A444F00BB866C /* CircleView.swift */,
+				35D1B1B12F3A511500BB866C /* SquareBasedPyramidView.swift */,
 			);
 			path = Views;
 			sourceTree = "<group>";
@@ -71,6 +76,7 @@
 			isa = PBXGroup;
 			children = (
 				35D1B1AB2F3A457200BB866C /* Circle.swift */,
+				35D1B1AF2F3A507A00BB866C /* SquareBasedPyramid.swift */,
 			);
 			path = Model;
 			sourceTree = "<group>";
@@ -148,7 +154,9 @@
 			buildActionMask = 2147483647;
 			files = (
 				35D1B1A82F3A444F00BB866C /* CircleView.swift in Sources */,
+				35D1B1B02F3A507A00BB866C /* SquareBasedPyramid.swift in Sources */,
 				35D1B1A52F3A432400BB866C /* GeometricFiguresApp.swift in Sources */,
+				35D1B1B22F3A511500BB866C /* SquareBasedPyramidView.swift in Sources */,
 				35D1B1AC2F3A457200BB866C /* Circle.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
